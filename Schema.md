@@ -15,15 +15,23 @@
 - indexed on: e-mail, username, session-token
 - avatar url will start with default image to be replaced
 
+## ```Server``` 
+| ```Column``` | Data-type | ```Details``` |
+| :---  |     :---   |     :--- |
+|  id   | integer     | not null, primary key    |
+| admin_id   | integer      | not null, foreign key    |
+|  name  | string     | not null, indexed  |
+|  icon_url |	string |	default image url   |
+|  user_limit  | integer     | not null, depends on type    |
+
 
 ## ```Channel``` 
 | ```Column``` | Data-type | ```Details``` |
 | :---  |     :---   |     :--- |
 |  id   | integer     | not null, primary key    |
 | admin_id   | integer      | not null, foreign key    |
-| parent_id   | integer      | foreign key, optional    |
+| server_id   | integer      | foreign key, optional    |
 |  name  | string     | not null, indexed  |
-| topic | string | not null |
 |  icon_url |	string |	default image url   |
 |  avatar_url |	string |	default image url   |
 |  type  | integer     | not null, type can be group, dm, voice  |
@@ -31,7 +39,7 @@
 |  last_message_id  | integer     | not null     |
 
 - optional parent ID for sub-channels
-- channels without parent IDs are surface level channels, left column. 
+- channels without parent IDs direct messages. 
 - channels with parent IDs will be nested under parent channels. 
 - user limit determined by type of channel.(voice, general, DM, group)
 
