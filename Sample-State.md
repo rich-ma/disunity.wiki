@@ -32,27 +32,29 @@
         content: "wow"
       }
     },
-
+    servers: {
+      4: {
+        id: 4,
+        adminId: 17,
+        name: "App Academy gaming",
+        topic: "learning cs by day, pwning noobs by night",
+        iconUrl: "https://upload.wikimedia.org/wikipedia/commons/7/7e/Appacademylogo.png",
+      }
+    }
     channels: {
       11: {
         id: 11,
-        adminId: 1,
-        parentId:  null,
+        serverId:  null,
         type: 1, //dm
         name: "Richard, Rob DM",
-        topic: "Whats for dinner?",
-        avatarUrl: "https://cpb-us-e1.wpmucdn.com/blogs.providence.edu/dist/c/16/files/2017/11/chicken-26i5ptd.jpg",
         userLimit: 2,
         lastMessageId: 2
       },
       3: {
-        id: 3,
-        adminId: 17,
-        parentId:  13,
-        type: 3,
-        name: "App Academy gaming",
-        topic: "learning cs by day, pwning noobs by night",
-        avatarUrl: "https://upload.wikimedia.org/wikipedia/commons/7/7e/Appacademylogo.png",
+        id: 4,
+        serverId:  4,
+        type: 3, //general
+        name: "a/A general chat",
         userLimit: null,
         lastMessageId: 10
       }
