@@ -1,0 +1,28 @@
+# HTML
+* `GET /` StaticPagesController#root
+
+# API Endpoints
+`users`
+  * `POST /api/users/` - signup
+
+`session`
+  * `POST /api/session` - login
+  * `DELETE /api/session` - logout
+
+`servers`
+  * `GET /api/servers` - fetch servers for current_user
+  * `POST /api/servers/:id` - create a new server with current_user as admin
+  * `EDIT /api/servers/:id` - edit a server if current_user is admin
+  * `DELETE /api/servers/:id` - delete a server if current_user is admin
+
+`channels`
+  * `POST /api/channels` - create a channel with a server_id, or none for a dm
+  * `PATCH /api/channels/:id` - edit a channel
+  * `DELETE /api/channels/:id` - delete a channel
+  * `GET /api/servers/:serverId/channels` - fetch all channels for a server
+
+`messages`
+  * `GET /api/channels/:id/messages` - fetches all messages for a channel
+  * `POST /api/messages` - create a message with a channel_id
+  * `PATCH /api/messages/:id` - edit a message
+  * `DELETE /api/messages/:id` - delete a message
