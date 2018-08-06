@@ -1,1 +1,1 @@
-Welcome to the disunity wiki!
+Welcome to the Disunity wiki!
