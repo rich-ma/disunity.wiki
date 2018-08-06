@@ -21,6 +21,7 @@
 |  id   | integer     | not null, primary key    |
 | admin_id   | integer      | not null, foreign key    |
 |  name  | string     | not null, indexed  |
+|  topic  | string     | optional  |
 |  icon_url |	string |	default image url   |
 |  user_limit  | integer     | not null, depends on type    |
 
