@@ -29,11 +29,8 @@
 | ```Column``` | Data-type | ```Details``` |
 | :---  |     :---   |     :--- |
 |  id   | integer     | not null, primary key    |
-| admin_id   | integer      | not null, foreign key    |
 | server_id   | integer      | foreign key, optional    |
 |  name  | string     | not null, indexed  |
-|  icon_url |	string |	default image url   |
-|  avatar_url |	string |	default image url   |
 |  type  | integer     | not null, type can be group, dm, voice  |
 |  user_limit  | integer     | not null, depends on type    |
 |  last_message_id  | integer     | not null     |
