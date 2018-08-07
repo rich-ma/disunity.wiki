@@ -100,7 +100,6 @@
     messageErrors: ['message body can't be blank'],
     friendshipsErrors: ['users are already friends'],
     channelMembershipErrors: ['User is already in the channel']
-
   },
   session: { currentUserId: 17 }
 }
