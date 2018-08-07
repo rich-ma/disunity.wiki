@@ -56,6 +56,7 @@
 |  ```id```   | integer     | not null, primary key    |
 | ```server_id```   | integer      | not null, foreign key    |
 | ```User_id```   | integer      | not null, foreign key    |
+| ```status```   | boolean      | default: false    |
 
 - indexed [user_id, server_id], each user can only be part of each server once.
 
