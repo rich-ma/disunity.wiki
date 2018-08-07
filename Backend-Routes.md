@@ -11,7 +11,7 @@
 
 `servers`
   * `GET /api/servers` - fetch servers for current_user
-  * `POST /api/servers/:id` - create a new server with current_user as admin
+  * `POST /api/servers` - create a new server with current_user as admin
   * `EDIT /api/servers/:id` - edit a server if current_user is admin
   * `DELETE /api/servers/:id` - delete a server if current_user is admin
 
@@ -21,7 +21,7 @@
   * `DELETE /api/channels/:id` - delete a channel
 
 `messages`
-  * `POST /api/messages` - create a message with a channel_id
+  * `POST /api/:channelId/messages` - create a message with a channel_id
   * `PATCH /api/messages/:id` - edit a message
   * `DELETE /api/messages/:id` - delete a message
 
