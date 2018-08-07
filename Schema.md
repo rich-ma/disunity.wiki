@@ -50,12 +50,19 @@
 |  ```content``` |	string |	not null  |
 
 # ```Joins-tables```
+## ```channel_memberships```
+| ```Column``` | ```Data-type``` | ```Details``` |
+| :---  |     :---   |     :--- |
+|  ```id```   | integer     | not null, primary key    |
+| ```channel_id```   | integer      | not null, foreign key    |
+| ```user_id```   | integer      | not null, foreign key    |
+
 ## ```server_memberships```
 | ```Column``` | ```Data-type``` | ```Details``` |
 | :---  |     :---   |     :--- |
 |  ```id```   | integer     | not null, primary key    |
 | ```server_id```   | integer      | not null, foreign key    |
-| ```User_id```   | integer      | not null, foreign key    |
+| ```user_id```   | integer      | not null, foreign key    |
 | ```status```   | boolean      | default: false    |
 
 - indexed [user_id, server_id], each user can only be part of each server once.
