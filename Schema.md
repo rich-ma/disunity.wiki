@@ -32,14 +32,13 @@
 | ```server_id```   | integer      | foreign key, optional    |
 |  ```name```  | string     | not null, indexed  |
 |  ```type```  | integer     | not null, type can be group, dm, voice  |
-|  ```user_limit```  | integer     | not null, depends on type    |
+|  ```user_limit```  | integer     | optional    |
 |  ```last_message_id```  | integer     | not null     |
 
 - optional parent ID for sub-channels
 - channels without parent IDs direct messages. 
 - channels with parent IDs will be nested under parent channels. 
-- user limit determined by type of channel.(voice, general, DM, group)
-
+- user limit only necessary for voice and DM
 
 ## ```Messages```
 | ```Column``` | ```Data-type``` | ```Details``` |
