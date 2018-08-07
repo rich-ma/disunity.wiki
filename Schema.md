@@ -50,14 +50,14 @@
 |  ```content``` |	string |	not null  |
 
 # ```Joins-tables```
-## ```channel_memberships```
+## ```server_memberships```
 | ```Column``` | ```Data-type``` | ```Details``` |
 | :---  |     :---   |     :--- |
 |  ```id```   | integer     | not null, primary key    |
-| ```channel_id```   | integer      | not null, foreign key    |
+| ```server_id```   | integer      | not null, foreign key    |
 | ```User_id```   | integer      | not null, foreign key    |
 
-- indexed [user_id, channel_id], each user can only be part of each channel once.
+- indexed [user_id, server_id], each user can only be part of each server once.
 
 ## ```friendships```
 | ```Column``` | ```Data-type``` | ```Details``` |
