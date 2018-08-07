@@ -102,5 +102,4 @@
     channelMembershipErrors: ['User is already in the channel']
   },
   session: { currentUserId: 17 }
-}
-```
+}```
