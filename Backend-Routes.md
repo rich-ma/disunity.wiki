@@ -25,9 +25,9 @@
   * `PATCH /api/messages/:id` - edit a message
   * `DELETE /api/messages/:id` - delete a message
 
-`channel_memberships`
-  * `POST /api/servers/:id` - create a joins table row for a user to a channel
-  * `DELETE /api/servers/:id` - removes a user from a channel
+`server_memberships`
+  * `POST /api/servers/:id` - create a joins table row for a user to a server
+  * `DELETE /api/servers/:id` - removes a user from a server
 
 `friendships`
   * `POST /api/users/:id` - create a joins table row for user1 to user2
