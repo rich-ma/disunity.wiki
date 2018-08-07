@@ -2,14 +2,14 @@
 ## ```User``` 
 | ```Column``` | ```Data-type``` | ```Details``` |
 | :---  |     :---   |     :--- |
-|  id   | integer     | not null, primary key    |
-|  nickname   | string     | optional    |
-| e-mail   | string      | not null, indexed, unique    |
-|  username  | string     | not null, indexed  |
-|  avatar_url |	string |	default image url   |
-|  password_digest  | string     | not null    |
-|  session_token  | string     | not null, indexed, unique    |
-|  username_salt  | integer     | not null, indexed, unique    |
+|  ```id```   | integer     | not null, primary key    |
+|  ```nickname```   | string     | optional    |
+| ```e-mail```   | string      | not null, indexed, unique    |
+|  ```username```  | string     | not null, indexed  |
+|  ```avatar_url``` |	string |	default image url   |
+|  ```password_digest```  | string     | not null    |
+|  ```session_token```  | string     | not null, indexed, unique    |
+|  ```username_salt```  | integer     | not null, indexed, unique    |
 
 
 - indexed on: e-mail, username, session-token
