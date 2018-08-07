@@ -91,12 +91,16 @@
       }
     }
   },
-  ui: {
-    loading: true/false
-  },
+  ui: { loading: true/false},
   errors: {
-    login: ["Incorrect username/password combination"],
-    messageForm: ["Message content cannot be blank"],
+    userErrors: ["Incorrect username/password combination"],
+    sessionErrors: ["Message content cannot be blank"],
+    serverErrors: ['server name can't be blank'],
+    channelErrors: ['channel name can't be blank'],
+    messageErrors: ['message body can't be blank'],
+    friendshipsErrors: ['users are already friends'],
+    channelMembershipErrors: ['User is already in the channel']
+
   },
   session: { currentUserId: 17 }
 }
