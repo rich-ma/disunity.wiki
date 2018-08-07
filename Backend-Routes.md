@@ -21,7 +21,7 @@
   * `DELETE /api/channels/:id` - delete a channel
 
 `messages`
-  * `POST /api/:channelId/messages` - create a message with a channel_id
+  * `POST /api/channels/:channel_id/messages` - create a message with a channel_id
   * `PATCH /api/messages/:id` - edit a message
   * `DELETE /api/messages/:id` - delete a message
 
