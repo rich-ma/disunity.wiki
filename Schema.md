@@ -14,6 +14,7 @@
 
 - indexed on: e-mail, username, session-token
 - avatar url will start with default image to be replaced
+- unique [:username, :username_salt] pairing.
 
 ## ```Server``` 
 | ```Column``` | ```Data-type``` | ```Details``` |
