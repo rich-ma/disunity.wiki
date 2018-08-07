@@ -19,10 +19,17 @@
   * `POST /api/channels` - create a channel with a server_id, or none for a dm
   * `PATCH /api/channels/:id` - edit a channel
   * `DELETE /api/channels/:id` - delete a channel
-  * `GET /api/servers/:serverId/channels` - fetch all channels for a server
 
 `messages`
-  * `GET /api/channels/:id/messages` - fetches all messages for a channel
   * `POST /api/messages` - create a message with a channel_id
   * `PATCH /api/messages/:id` - edit a message
   * `DELETE /api/messages/:id` - delete a message
+
+`channel_memberships`
+  * `POST /api/servers/:id` - create a joins table row for a user to a channel
+  * `DELETE /api/servers/:id` - removes a user from a channel
+
+`friendships`
+  * `POST /api/users/:id` - create a joins table row for user1 to user2
+  * `DELETE /api/users/:id` - removes a user friendship
+
