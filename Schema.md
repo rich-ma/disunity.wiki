@@ -9,7 +9,7 @@
 |  ```avatar_url``` |	string |	default image url   |
 |  ```password_digest```  | string     | not null    |
 |  ```session_token```  | string     | not null, indexed, unique    |
-|  ```username_salt```  | integer     | not null, indexed, unique    |
+|  ```username_salt```  | integer     | not null, indexed   |
 
 
 - indexed on: e-mail, username, session-token
