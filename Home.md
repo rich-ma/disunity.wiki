@@ -4,8 +4,7 @@ Welcome to the Disunity wiki!
 
 DisUnity Directory:
 
-[MVPs](https://github.com/rich-ma/disunity/wiki/MVPs)
-
+`[MVPs](https://github.com/rich-ma/disunity/wiki/MVPs)`
 [Backend Routes](https://github.com/rich-ma/disunity/wiki/Backend-Routes)
 
 [Frontend Routes](https://github.com/rich-ma/disunity/wiki/Frontend-Routes)
