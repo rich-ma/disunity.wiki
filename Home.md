@@ -2,13 +2,10 @@ Welcome to the Disunity wiki!
 
 [DisUnity Live Demo!](https://disunity.herokuapp.com/#/)
 
-DisUnity Directory:
+## DisUnity Directory:
 
-[MVPs](https://github.com/rich-ma/disunity/wiki/MVPs)
-[Backend Routes](https://github.com/rich-ma/disunity/wiki/Backend-Routes)
-
-[Frontend Routes](https://github.com/rich-ma/disunity/wiki/Frontend-Routes)
-
-[Sample State](https://github.com/rich-ma/disunity/wiki/Sample-State)
-
-[Schema](https://github.com/rich-ma/disunity/wiki/Schema)
+1. [MVPs](https://github.com/rich-ma/disunity/wiki/MVPs) 
+2. [Backend Routes](https://github.com/rich-ma/disunity/wiki/Backend-Routes)
+3. [Frontend Routes](https://github.com/rich-ma/disunity/wiki/Frontend-Routes)
+4. [Sample State](https://github.com/rich-ma/disunity/wiki/Sample-State)
+5. [Schema](https://github.com/rich-ma/disunity/wiki/Schema)
