@@ -10,7 +10,6 @@
 **4. Servers(Guilds)**
    * Servers have admins who can edit their server name, icon
    * Admins can delete their servers and decide if users can create channels
-   * Users can join servers via invite
    * Users can create their own servers
 
 **5. Channels within servers**
